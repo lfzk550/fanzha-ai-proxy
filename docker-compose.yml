@@ -1,0 +1,10 @@
+services:
+    fanzha-ai-proxy:
+        image: fanzha-ai-proxy
+        container_name: fanzha-container
+        ports:
+        - "8088:8088"
+        environment:
+            FANZHA_ACCESS_TOKEN: your_access_token_here
+            FANZHA_REFRESH_TOKEN: your_refresh_token_here
+        restart: always

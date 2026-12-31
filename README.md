@@ -108,6 +108,30 @@ python main.py
 
 服务默认运行在 `http://127.0.0.1:8088`。
 
+## 🐋 Docker启动
+
+### 1. 构建镜像
+
+```bash
+docker build -t fanzha-ai-proxy .
+```   
+
+### 2. 运行容器
+
+```bash
+docker run -d --name fanzha-ai-proxy \
+  -p 8088:8088 \
+  -e FANZHA_ACCESS_TOKEN="你的Access_Token" \
+  -e FANZHA_REFRESH_TOKEN="你的Refresh_Token" \
+  fanzha-ai-proxy
+```
+
+#### 或者运行docker-compose
+
+```bash
+docker-compose up -d
+```
+
 ---
 
 ## 💻 客户端调用示例
